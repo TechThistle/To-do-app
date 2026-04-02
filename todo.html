@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Todo App</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f6f8fb;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        padding: 40px 0;
+      }
+      .app-container {
+        width: min(520px, 100%);
+        background: #fff;
+        padding: 24px;
+        border-radius: 16px;
+        box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      }
+      h1 {
+        margin: 0 0 20px;
+        font-size: 28px;
+        text-align: center;
+        color: #111827;
+      }
+      .todo-form {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 22px;
+      }
+      .todo-form input {
+        flex: 1;
+        padding: 12px 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 10px;
+        font-size: 15px;
+      }
+      .todo-form button {
+        padding: 12px 16px;
+        border: none;
+        border-radius: 10px;
+        background: #2563eb;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .todo-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .todo-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 16px;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        margin-bottom: 12px;
+        background: #fafafa;
+      }
+      .todo-item span {
+        flex: 1;
+      }
+      .delete-button {
+        border: none;
+        background: #ef4444;
+        color: white;
+        padding: 10px 14px;
+        border-radius: 10px;
+        cursor: pointer;
+      }
+      .empty-message {
+        color: #6b7280;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+      const { useState } = React;
+
+      function TodoInput({ onAdd }) {
+        const [value, setValue] = useState('');
+
+        const handleSubmit = (event) => {
+          event.preventDefault();
+          const trimmed = value.trim();
+          if (!trimmed) return;
+          onAdd(trimmed);
+          setValue('');
+        };
+
+        return (
+          <form onSubmit={handleSubmit} className="todo-form">
+            <input
+              type="text"
+              value={value}
+              onChange={(event) => setValue(event.target.value)}
+              placeholder="Add a new todo"
+            />
+            <button type="submit">Add</button>
+          </form>
+        );
+      }
+
+      function TodoList({ todos, onDelete }) {
+        if (todos.length === 0) {
+          return <p className="empty-message">No todos yet. Add one to get started.</p>;
+        }
+
+        return (
+          <ul className="todo-list">
+            {todos.map((todo) => (
+              <li key={todo.id} className="todo-item">
+                <span>{todo.text}</span>
+                <button className="delete-button" onClick={() => onDelete(todo.id)}>
+                  Delete
+                </button>
+              </li>
+            ))}
+          </ul>
+        );
+      }
+
+      function App() {
+        const [todos, setTodos] = useState([]);
+
+        const addTodo = (text) => {
+          setTodos((current) => [{ id: Date.now(), text }, ...current]);
+        };
+
+        const deleteTodo = (id) => {
+          setTodos((current) => current.filter((todo) => todo.id !== id));
+        };
+
+        return (
+          <div className="app-container">
+            <h1>React Todo App</h1>
+            <TodoInput onAdd={addTodo} />
+            <TodoList todos={todos} onDelete={deleteTodo} />
+          </div>
+        );
+      }
+
+      ReactDOM.render(<App />, document.getElementById('root'));
+    </script>
+  </body>
+</html>

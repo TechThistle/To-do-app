@@ -1,0 +1,1481 @@
+﻿node.exe : npm info using npm@11.6.2
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm info using npm@11.6.2:String) 
+    [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm info using node@v24.12.0
+npm http fetch GET 200 https://registry.npmjs.org/react 346ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/react-dom 139ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/react-scripts 124ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/typescript 119ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/bfj 156ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint 173ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/semver 49ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/prompts 52ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/resolve 46ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/fs-extra 44ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/webpack 69ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/scheduler 466ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/css-loader 305ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2fcore 252ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/react-dev-utils 39ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/jest-circus 349ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/babel-eslint 322ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/webpack-dev-server 47ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-plugin-react 37ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-plugin-jest 329ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/jest-watch-typeahead 113ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-plugin-import 142ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/workbox-webpack-plugin 141ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-plugin-jsx-a11y 169ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/mini-css-extract-plugin 52ms 
+(cache revalidated)
+npm http fetch GET 200 
+https://registry.npmjs.org/@typescript-eslint%2feslint-plugin 152ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-plugin-flowtype 704ms 
+(cache revalidated)
+npm http fetch GET 200 
+https://registry.npmjs.org/eslint-plugin-testing-library 474ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/fsevents 127ms (cache 
+revalidated)
+npm http fetch GET 200 
+https://registry.npmjs.org/@pmmmwh%2freact-refresh-webpack-plugin 676ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2fparser 
+118ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/jest 337ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@types%2fwebpack 894ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/react-refresh 75ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/sockjs-client 360ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/type-fest 37ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/webpack-hot-middleware 324ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/webpack-plugin-serve 44ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/lodash 463ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2fparser 51ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2fhelpers 55ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2ftemplate 42ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2ftraverse 46ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2ftypes 737ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/convert-source-map 43ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2fgenerator 303ms 
+(cache revalidated)
+npm http fetch GET 200 
+https://registry.npmjs.org/@babel%2fhelper-module-transforms 324ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/debug 44ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/ajv 52ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/source-map 1248ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/acorn 44ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/neo-async 43ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-scope 34ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/micromatch 56ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/loader-utils 42ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/schema-utils 52ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/enhanced-resolve 36ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/terser-webpack-plugin 43ms 
+(cache revalidated)
+npm http fetch GET 200 
+https://registry.npmjs.org/@typescript-eslint%2fscope-manager 110ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/tsutils 339ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/source-map 887ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/ajv 112ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/ignore 77ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/js-yaml 40ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/enquirer 38ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/table 372ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@eslint%2feslintrc 50ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-utils 310ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-visitor-keys 33ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/jsonpath 9ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss 9ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/doctrine 34ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2fcode-frame 308ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/aria-query 22ms (cache hit)
+npm http cache https://registry.npmjs.org/axe-core 45ms (cache hit)
+npm http fetch GET 200 
+https://registry.npmjs.org/@typescript-eslint%2fexperimental-utils 1148ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/jsx-ast-utils 11ms (cache hit)
+npm http cache https://registry.npmjs.org/axobject-query 542ms (cache hit)
+npm http cache https://registry.npmjs.org/object.entries 10ms (cache hit)
+npm http cache https://registry.npmjs.org/es-iterator-helpers 18ms (cache hit)
+npm http cache https://registry.npmjs.org/expect 11ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/@typescript-eslint%2fexperimental-utils 115ms 
+(cache hit)
+npm http fetch GET 200 
+https://registry.npmjs.org/@typescript-eslint%2fexperimental-utils 1218ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/jest-util 573ms (cache hit)
+npm http cache https://registry.npmjs.org/jest-snapshot 364ms (cache hit)
+npm http cache https://registry.npmjs.org/pretty-format 87ms (cache hit)
+npm http cache https://registry.npmjs.org/jest-watcher 138ms (cache hit)
+npm http cache https://registry.npmjs.org/globby 213ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/chalk 254ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/shell-quote 42ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/strip-ansi 186ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/browserslist 65ms (cache hit)
+npm http cache https://registry.npmjs.org/fork-ts-checker-webpack-plugin 57ms 
+(cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/escape-string-regexp 147ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/ws 66ms (cache hit)
+npm http cache https://registry.npmjs.org/yargs 65ms (cache hit)
+npm http cache https://registry.npmjs.org/sockjs 86ms (cache hit)
+npm http cache https://registry.npmjs.org/express 106ms (cache hit)
+npm http cache https://registry.npmjs.org/chokidar 109ms (cache hit)
+npm http cache https://registry.npmjs.org/import-local 103ms (cache hit)
+npm http cache https://registry.npmjs.org/supports-color 156ms (cache hit)
+npm http cache https://registry.npmjs.org/is-absolute-url 337ms (cache hit)
+npm http cache https://registry.npmjs.org/workbox-build 248ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/cross-spawn 944ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2fruntime 126ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/typescript 94ms (cache hit)
+npm http cache https://registry.npmjs.org/eslint 105ms (cache hit)
+npm http cache https://registry.npmjs.org/tslib 75ms (cache hit)
+npm http fetch GET 200 
+https://registry.npmjs.org/@typescript-eslint%2ftypescript-estree 170ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/esprima 101ms (cache hit)
+npm http cache https://registry.npmjs.org/underscore 109ms (cache hit)
+npm http cache https://registry.npmjs.org/picocolors 207ms (cache hit)
+npm http cache https://registry.npmjs.org/ajv 73ms (cache hit)
+npm http cache https://registry.npmjs.org/uri-js 90ms (cache hit)
+npm http cache https://registry.npmjs.org/ajv 95ms (cache hit)
+npm http cache https://registry.npmjs.org/eslint 70ms (cache hit)
+npm http cache https://registry.npmjs.org/jiti 36ms (cache hit)
+npm http cache https://registry.npmjs.org/object.assign 42ms (cache hit)
+npm http cache https://registry.npmjs.org/math-intrinsics 73ms (cache hit)
+npm http cache https://registry.npmjs.org/es-abstract 76ms (cache hit)
+npm http cache https://registry.npmjs.org/node-exports-info 90ms (cache hit)
+npm http cache https://registry.npmjs.org/eslint 90ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/@typescript-eslint%2ftypescript-estree 134ms (cache 
+hit)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint%2ftypes 
+426ms (cache revalidated)
+npm http cache https://registry.npmjs.org/jest-haste-map 67ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/jest-resolve 89ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/ajv 12ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/json5 36ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/ansi-styles 10ms (cache hit)
+npm http cache https://registry.npmjs.org/caniuse-lite 38ms (cache hit)
+npm http cache https://registry.npmjs.org/node-releases 64ms (cache hit)
+npm http cache https://registry.npmjs.org/fast-glob 114ms (cache hit)
+npm http cache https://registry.npmjs.org/webpack 132ms (cache hit)
+npm http cache https://registry.npmjs.org/braces 133ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/estraverse 261ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/is-wsl 131ms (cache hit)
+npm http cache https://registry.npmjs.org/terser 68ms (cache hit)
+npm http cache https://registry.npmjs.org/cacache 96ms (cache hit)
+npm http cache https://registry.npmjs.org/serialize-javascript 74ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/memory-fs 469ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/anymatch 59ms (cache hit)
+npm http cache https://registry.npmjs.org/readdirp 62ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/glob-parent 112ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/is-binary-path 69ms (cache hit)
+npm http cache https://registry.npmjs.org/qs 66ms (cache hit)
+npm http cache https://registry.npmjs.org/array-flatten 94ms (cache hit)
+npm http cache https://registry.npmjs.org/resolve-cwd 93ms (cache hit)
+npm http cache https://registry.npmjs.org/uuid 88ms (cache hit)
+npm http cache https://registry.npmjs.org/websocket-driver 63ms (cache hit)
+npm http cache https://registry.npmjs.org/ansi-regex 56ms (cache hit)
+npm http cache https://registry.npmjs.org/has-flag 39ms (cache hit)
+npm http cache https://registry.npmjs.org/cliui 33ms (cache hit)
+npm http cache https://registry.npmjs.org/string-width 36ms (cache hit)
+npm http cache https://registry.npmjs.org/find-up 44ms (cache hit)
+npm http cache https://registry.npmjs.org/yargs-parser 46ms (cache hit)
+npm http cache https://registry.npmjs.org/@hapi%2fjoi 44ms (cache hit)
+npm http cache https://registry.npmjs.org/rollup 82ms (cache hit)
+npm http cache https://registry.npmjs.org/common-tags 195ms (cache hit)
+npm http cache https://registry.npmjs.org/workbox-routing 50ms (cache hit)
+npm http cache https://registry.npmjs.org/workbox-core 206ms (cache hit)
+npm http cache https://registry.npmjs.org/workbox-precaching 184ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/@surma%2frollup-plugin-off-main-thread 192ms (cache 
+hit)
+npm http fetch GET 200 https://registry.npmjs.org/@babel%2fpreset-env 398ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/object-inspect 21ms (cache hit)
+npm http cache https://registry.npmjs.org/function.prototype.name 25ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@typescript-eslint%2fvisitor-keys 
+102ms (cache hit)
+npm http cache https://registry.npmjs.org/json-schema-traverse 100ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/fast-uri 112ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/jest-worker 83ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/minimist 6ms (cache hit)
+npm http cache https://registry.npmjs.org/color-convert 6ms (cache hit)
+npm http cache https://registry.npmjs.org/color-name 6ms (cache hit)
+npm http cache https://registry.npmjs.org/@nodelib%2ffs.walk 32ms (cache hit)
+npm http cache https://registry.npmjs.org/extend-shallow 38ms (cache hit)
+npm http cache https://registry.npmjs.org/fill-range 44ms (cache hit)
+npm http cache https://registry.npmjs.org/nan 56ms (cache hit)
+npm http cache https://registry.npmjs.org/binary-extensions 59ms (cache hit)
+npm http cache https://registry.npmjs.org/readable-stream 33ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/is-glob 347ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/normalize-path 905ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/is-extendable 13ms (cache hit)
+npm http cache https://registry.npmjs.org/is-number 13ms (cache hit)
+npm http cache https://registry.npmjs.org/to-regex-range 14ms (cache hit)
+npm http cache https://registry.npmjs.org/ms 9ms (cache hit)
+npm http cache https://registry.npmjs.org/kind-of 7ms (cache hit)
+npm http cache https://registry.npmjs.org/resolve-from 6ms (cache hit)
+npm http cache https://registry.npmjs.org/safe-buffer 46ms (cache hit)
+npm http cache https://registry.npmjs.org/string_decoder 47ms (cache hit)
+npm http cache https://registry.npmjs.org/isarray 52ms (cache hit)
+npm http cache https://registry.npmjs.org/locate-path 38ms (cache hit)
+npm http cache https://registry.npmjs.org/wrap-ansi 44ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/emoji-regex 62ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/is-fullwidth-code-point 28ms (cache 
+hit)
+npm http fetch GET 200 https://registry.npmjs.org/camelcase 57ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/path-exists 7ms (cache hit)
+npm http cache https://registry.npmjs.org/p-locate 9ms (cache hit)
+npm http cache https://registry.npmjs.org/ssri 289ms (cache hit)
+npm http cache https://registry.npmjs.org/chownr 322ms (cache hit)
+npm http cache https://registry.npmjs.org/rimraf 326ms (cache hit)
+npm http cache https://registry.npmjs.org/commander 80ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-compilation-targets 
+66ms (cache hit)
+npm http cache https://registry.npmjs.org/@babel%2fhelper-compilation-targets 
+74ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/@babel%2fplugin-transform-regenerator 82ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/@babel%2fpreset-modules 58ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/core-js-compat 40ms (cache hit)
+npm http cache https://registry.npmjs.org/babel-plugin-polyfill-corejs3 65ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/@hapi%2fhoek 40ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/universalify 53ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/jsonfile 68ms (cache 
+revalidated)
+npm http cache 
+https://registry.npmjs.org/@babel%2fhelper-define-polyfill-provider 5ms (cache 
+hit)
+npm http cache workbox-webpack-plugin@https://registry.npmjs.org/workbox-webpac
+k-plugin/-/workbox-webpack-plugin-5.1.4.tgz 0ms (cache hit)
+npm http cache webpack-dev-server@https://registry.npmjs.org/webpack-dev-server
+/-/webpack-dev-server-3.11.1.tgz 0ms (cache hit)
+npm http cache webpack@https://registry.npmjs.org/webpack/-/webpack-4.44.2.tgz 
+0ms (cache hit)
+npm http cache 
+typescript@https://registry.npmjs.org/typescript/-/typescript-6.0.2.tgz 0ms 
+(cache hit)
+npm http cache 
+scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.20.2.tgz 0ms 
+(cache hit)
+npm http cache resolve@https://registry.npmjs.org/resolve/-/resolve-1.18.1.tgz 
+0ms (cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-7.3.2.tgz 0ms 
+(cache hit)
+npm http cache react-dev-utils@https://registry.npmjs.org/react-dev-utils/-/rea
+ct-dev-utils-11.0.4.tgz 0ms (cache hit)
+npm http cache react-scripts@https://registry.npmjs.org/react-scripts/-/react-s
+cripts-4.0.3.tgz 0ms (cache hit)
+npm http cache 
+react-dom@https://registry.npmjs.org/react-dom/-/react-dom-17.0.2.tgz 0ms 
+(cache hit)
+npm http cache react@https://registry.npmjs.org/react/-/react-17.0.2.tgz 0ms 
+(cache hit)
+npm http cache mini-css-extract-plugin@https://registry.npmjs.org/mini-css-extr
+act-plugin/-/mini-css-extract-plugin-0.11.3.tgz 0ms (cache hit)
+npm http cache jest-watch-typeahead@https://registry.npmjs.org/jest-watch-typea
+head/-/jest-watch-typeahead-0.6.1.tgz 0ms (cache hit)
+npm http cache 
+jest-circus@https://registry.npmjs.org/jest-circus/-/jest-circus-26.6.0.tgz 
+0ms (cache hit)
+npm http cache eslint-plugin-testing-library@https://registry.npmjs.org/eslint-
+plugin-testing-library/-/eslint-plugin-testing-library-3.10.2.tgz 0ms (cache 
+hit)
+npm http cache eslint-plugin-jest@https://registry.npmjs.org/eslint-plugin-jest
+/-/eslint-plugin-jest-24.7.0.tgz 0ms (cache hit)
+npm http cache eslint-plugin-import@https://registry.npmjs.org/eslint-plugin-im
+port/-/eslint-plugin-import-2.32.0.tgz 0ms (cache hit)
+npm http cache eslint-plugin-flowtype@https://registry.npmjs.org/eslint-plugin-
+flowtype/-/eslint-plugin-flowtype-5.10.0.tgz 0ms (cache hit)
+npm http cache eslint@https://registry.npmjs.org/eslint/-/eslint-7.32.0.tgz 
+0ms (cache hit)
+npm http cache 
+css-loader@https://registry.npmjs.org/css-loader/-/css-loader-4.3.0.tgz 0ms 
+(cache hit)
+npm http cache 
+babel-eslint@https://registry.npmjs.org/babel-eslint/-/babel-eslint-10.1.0.tgz 
+0ms (cache hit)
+npm http cache bfj@https://registry.npmjs.org/bfj/-/bfj-7.1.0.tgz 0ms (cache 
+hit)
+npm http cache tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 0ms 
+(cache hit)
+npm http cache tsutils@https://registry.npmjs.org/tsutils/-/tsutils-3.21.0.tgz 
+0ms (cache hit)
+npm http cache @typescript-eslint/typescript-estree@https://registry.npmjs.org/
+@typescript-eslint/typescript-estree/-/typescript-estree-4.33.0.tgz 0ms (cache 
+hit)
+npm http cache @typescript-eslint/scope-manager@https://registry.npmjs.org/@typ
+escript-eslint/scope-manager/-/scope-manager-4.33.0.tgz 0ms (cache hit)
+npm http cache @typescript-eslint/experimental-utils@https://registry.npmjs.org
+/@typescript-eslint/experimental-utils/-/experimental-utils-4.33.0.tgz 0ms 
+(cache hit)
+npm http cache 
+universalify@https://registry.npmjs.org/universalify/-/universalify-0.1.2.tgz 
+0ms (cache hit)
+npm http cache 
+jsonfile@https://registry.npmjs.org/jsonfile/-/jsonfile-4.0.0.tgz 0ms (cache 
+hit)
+npm http cache 
+resolve@https://registry.npmjs.org/resolve/-/resolve-1.22.11.tgz 0ms (cache 
+hit)
+npm http cache @babel/helper-define-polyfill-provider@https://registry.npmjs.or
+g/@babel/helper-define-polyfill-provider/-/helper-define-polyfill-provider-0.6.
+8.tgz 0ms (cache hit)
+npm http cache core-js-compat@https://registry.npmjs.org/core-js-compat/-/core-
+js-compat-3.49.0.tgz 0ms (cache hit)
+npm http cache 
+@hapi/hoek@https://registry.npmjs.org/@hapi/hoek/-/hoek-8.5.1.tgz 0ms (cache 
+hit)
+npm http cache babel-plugin-polyfill-corejs3@https://registry.npmjs.org/babel-p
+lugin-polyfill-corejs3/-/babel-plugin-polyfill-corejs3-0.14.2.tgz 0ms (cache 
+hit)
+npm http cache @babel/preset-modules@https://registry.npmjs.org/@babel/preset-m
+odules/-/preset-modules-0.1.6-no-external-plugins.tgz 0ms (cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 0ms 
+(cache hit)
+npm http cache @babel/plugin-transform-regenerator@https://registry.npmjs.org/@
+babel/plugin-transform-regenerator/-/plugin-transform-regenerator-7.29.0.tgz 
+0ms (cache hit)
+npm http cache @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/tra
+verse-7.29.0.tgz 0ms (cache hit)
+npm http cache 
+@babel/types@https://registry.npmjs.org/@babel/types/-/types-7.29.0.tgz 0ms 
+(cache hit)
+npm http cache @babel/template@https://registry.npmjs.org/@babel/template/-/tem
+plate-7.28.6.tgz 0ms (cache hit)
+npm http cache 
+@babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.29.2.tgz 0ms 
+(cache hit)
+npm http cache 
+@babel/helpers@https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.2.tgz 
+0ms (cache hit)
+npm http cache @babel/helper-compilation-targets@https://registry.npmjs.org/@ba
+bel/helper-compilation-targets/-/helper-compilation-targets-7.28.6.tgz 0ms 
+(cache hit)
+npm http cache @babel/generator@https://registry.npmjs.org/@babel/generator/-/g
+enerator-7.29.1.tgz 0ms (cache hit)
+npm http cache workbox-routing@https://registry.npmjs.org/workbox-routing/-/wor
+kbox-routing-5.1.4.tgz 0ms (cache hit)
+npm http cache @babel/helper-module-transforms@https://registry.npmjs.org/@babe
+l/helper-module-transforms/-/helper-module-transforms-7.28.6.tgz 0ms (cache 
+hit)
+npm http cache workbox-precaching@https://registry.npmjs.org/workbox-precaching
+/-/workbox-precaching-5.1.4.tgz 0ms (cache hit)
+npm http cache 
+workbox-core@https://registry.npmjs.org/workbox-core/-/workbox-core-5.1.4.tgz 
+0ms (cache hit)
+npm http cache rollup@https://registry.npmjs.org/rollup/-/rollup-1.32.1.tgz 
+0ms (cache hit)
+npm http cache 
+source-map@https://registry.npmjs.org/source-map/-/source-map-0.7.6.tgz 0ms 
+(cache hit)
+npm http cache 
+fs-extra@https://registry.npmjs.org/fs-extra/-/fs-extra-8.1.0.tgz 0ms (cache 
+hit)
+npm http cache 
+common-tags@https://registry.npmjs.org/common-tags/-/common-tags-1.8.2.tgz 0ms 
+(cache hit)
+npm http cache @surma/rollup-plugin-off-main-thread@https://registry.npmjs.org/
+@surma/rollup-plugin-off-main-thread/-/rollup-plugin-off-main-thread-1.4.2.tgz 
+0ms (cache hit)
+npm http cache @hapi/joi@https://registry.npmjs.org/@hapi/joi/-/joi-15.1.1.tgz 
+0ms (cache hit)
+npm http cache @babel/preset-env@https://registry.npmjs.org/@babel/preset-env/-
+/preset-env-7.29.2.tgz 0ms (cache hit)
+npm http cache workbox-build@https://registry.npmjs.org/workbox-build/-/workbox
+-build-5.1.4.tgz 0ms (cache hit)
+npm http cache 
+@babel/core@https://registry.npmjs.org/@babel/core/-/core-7.29.0.tgz 0ms 
+(cache hit)
+npm http cache 
+@babel/runtime@https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.2.tgz 
+0ms (cache hit)
+npm http cache websocket-driver@https://registry.npmjs.org/websocket-driver/-/w
+ebsocket-driver-0.7.4.tgz 0ms (cache hit)
+npm http cache uuid@https://registry.npmjs.org/uuid/-/uuid-8.3.2.tgz 0ms 
+(cache hit)
+npm http cache uri-js@https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz 0ms 
+(cache hit)
+npm http cache string_decoder@https://registry.npmjs.org/string_decoder/-/strin
+g_decoder-1.1.1.tgz 0ms (cache hit)
+npm http cache ajv@https://registry.npmjs.org/ajv/-/ajv-6.14.0.tgz 0ms (cache 
+hit)
+npm http cache 
+safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 0ms 
+(cache hit)
+npm http cache readable-stream@https://registry.npmjs.org/readable-stream/-/rea
+dable-stream-2.3.8.tgz 0ms (cache hit)
+npm http cache isarray@https://registry.npmjs.org/isarray/-/isarray-1.0.0.tgz 
+0ms (cache hit)
+npm http cache qs@https://registry.npmjs.org/qs/-/qs-6.14.2.tgz 0ms (cache hit)
+npm http cache 
+safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 0ms 
+(cache hit)
+npm http cache array-flatten@https://registry.npmjs.org/array-flatten/-/array-f
+latten-1.1.1.tgz 0ms (cache hit)
+npm http cache sockjs-client@https://registry.npmjs.org/sockjs-client/-/sockjs-
+client-1.6.1.tgz 0ms (cache hit)
+npm http cache debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz 0ms 
+(cache hit)
+npm http cache sockjs@https://registry.npmjs.org/sockjs/-/sockjs-0.3.24.tgz 
+0ms (cache hit)
+npm http cache ms@https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+npm http cache express@https://registry.npmjs.org/express/-/express-4.22.1.tgz 
+0ms (cache hit)
+npm http cache 
+strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-5.2.0.tgz 0ms 
+(cache hit)
+npm http cache 
+yargs-parser@https://registry.npmjs.org/yargs-parser/-/yargs-parser-13.1.2.tgz 
+0ms (cache hit)
+npm http cache debug@https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 0ms 
+(cache hit)
+npm http cache 
+wrap-ansi@https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-5.1.0.tgz 0ms 
+(cache hit)
+npm http cache 
+ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-4.1.1.tgz 0ms 
+(cache hit)
+npm http cache supports-color@https://registry.npmjs.org/supports-color/-/suppo
+rts-color-6.1.0.tgz 0ms (cache hit)
+npm http cache to-regex-range@https://registry.npmjs.org/to-regex-range/-/to-re
+gex-range-2.1.1.tgz 0ms (cache hit)
+npm http cache 
+strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-3.0.1.tgz 0ms 
+(cache hit)
+npm http cache 
+strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-5.2.0.tgz 0ms 
+(cache hit)
+npm http cache 
+string-width@https://registry.npmjs.org/string-width/-/string-width-3.1.0.tgz 
+0ms (cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 0ms 
+(cache hit)
+npm http cache 
+ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-4.1.1.tgz 0ms 
+(cache hit)
+npm http cache 
+resolve-from@https://registry.npmjs.org/resolve-from/-/resolve-from-3.0.0.tgz 
+0ms (cache hit)
+npm http cache 
+schema-utils@https://registry.npmjs.org/schema-utils/-/schema-utils-1.0.0.tgz 
+0ms (cache hit)
+npm http cache 
+path-exists@https://registry.npmjs.org/path-exists/-/path-exists-3.0.0.tgz 0ms 
+(cache hit)
+npm http cache 
+resolve-cwd@https://registry.npmjs.org/resolve-cwd/-/resolve-cwd-2.0.0.tgz 0ms 
+(cache hit)
+npm http cache 
+readdirp@https://registry.npmjs.org/readdirp/-/readdirp-2.2.1.tgz 0ms (cache 
+hit)
+npm http cache 
+p-locate@https://registry.npmjs.org/p-locate/-/p-locate-3.0.0.tgz 0ms (cache 
+hit)
+npm http cache 
+locate-path@https://registry.npmjs.org/locate-path/-/locate-path-3.0.0.tgz 0ms 
+(cache hit)
+npm http cache 
+micromatch@https://registry.npmjs.org/micromatch/-/micromatch-3.1.10.tgz 0ms 
+(cache hit)
+npm http cache kind-of@https://registry.npmjs.org/kind-of/-/kind-of-3.2.2.tgz 
+0ms (cache hit)
+npm http cache 
+is-number@https://registry.npmjs.org/is-number/-/is-number-3.0.0.tgz 0ms 
+(cache hit)
+npm http cache is-fullwidth-code-point@https://registry.npmjs.org/is-fullwidth-
+code-point/-/is-fullwidth-code-point-2.0.0.tgz 0ms (cache hit)
+npm http cache is-extendable@https://registry.npmjs.org/is-extendable/-/is-exte
+ndable-0.1.1.tgz 0ms (cache hit)
+npm http cache is-binary-path@https://registry.npmjs.org/is-binary-path/-/is-bi
+nary-path-1.0.1.tgz 0ms (cache hit)
+npm http cache is-absolute-url@https://registry.npmjs.org/is-absolute-url/-/is-
+absolute-url-3.0.3.tgz 0ms (cache hit)
+npm http cache 
+import-local@https://registry.npmjs.org/import-local/-/import-local-2.0.0.tgz 
+0ms (cache hit)
+npm http cache 
+has-flag@https://registry.npmjs.org/has-flag/-/has-flag-3.0.0.tgz 0ms (cache 
+hit)
+npm http cache 
+glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-3.1.0.tgz 0ms 
+(cache hit)
+npm http cache extend-shallow@https://registry.npmjs.org/extend-shallow/-/exten
+d-shallow-2.0.1.tgz 0ms (cache hit)
+npm http cache is-glob@https://registry.npmjs.org/is-glob/-/is-glob-3.1.0.tgz 
+0ms (cache hit)
+npm http cache find-up@https://registry.npmjs.org/find-up/-/find-up-3.0.0.tgz 
+0ms (cache hit)
+npm http cache 
+fill-range@https://registry.npmjs.org/fill-range/-/fill-range-4.0.0.tgz 0ms 
+(cache hit)
+npm http cache 
+color-name@https://registry.npmjs.org/color-name/-/color-name-1.1.3.tgz 0ms 
+(cache hit)
+npm http cache cliui@https://registry.npmjs.org/cliui/-/cliui-5.0.0.tgz 0ms 
+(cache hit)
+npm http cache color-convert@https://registry.npmjs.org/color-convert/-/color-c
+onvert-1.9.3.tgz 0ms (cache hit)
+npm http cache 
+strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-5.2.0.tgz 0ms 
+(cache hit)
+npm http cache 
+ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-4.1.1.tgz 0ms 
+(cache hit)
+npm http cache 
+chokidar@https://registry.npmjs.org/chokidar/-/chokidar-2.1.8.tgz 0ms (cache 
+hit)
+npm http cache 
+camelcase@https://registry.npmjs.org/camelcase/-/camelcase-5.3.1.tgz 0ms 
+(cache hit)
+npm http cache binary-extensions@https://registry.npmjs.org/binary-extensions/-
+/binary-extensions-1.13.1.tgz 0ms (cache hit)
+npm http cache 
+anymatch@https://registry.npmjs.org/anymatch/-/anymatch-2.0.0.tgz 0ms (cache 
+hit)
+npm http cache extend-shallow@https://registry.npmjs.org/extend-shallow/-/exten
+d-shallow-2.0.1.tgz 0ms (cache hit)
+npm http cache braces@https://registry.npmjs.org/braces/-/braces-2.3.2.tgz 0ms 
+(cache hit)
+npm http cache normalize-path@https://registry.npmjs.org/normalize-path/-/norma
+lize-path-2.1.1.tgz 0ms (cache hit)
+npm http cache 
+ansi-styles@https://registry.npmjs.org/ansi-styles/-/ansi-styles-3.2.1.tgz 0ms 
+(cache hit)
+npm http cache 
+ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-2.1.1.tgz 0ms 
+(cache hit)
+npm http cache ws@https://registry.npmjs.org/ws/-/ws-6.2.3.tgz 0ms (cache hit)
+npm http cache string_decoder@https://registry.npmjs.org/string_decoder/-/strin
+g_decoder-1.1.1.tgz 0ms (cache hit)
+npm http cache 
+safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 0ms 
+(cache hit)
+npm http cache readable-stream@https://registry.npmjs.org/readable-stream/-/rea
+dable-stream-2.3.8.tgz 0ms (cache hit)
+npm http cache isarray@https://registry.npmjs.org/isarray/-/isarray-1.0.0.tgz 
+0ms (cache hit)
+npm http cache terser@https://registry.npmjs.org/terser/-/terser-4.8.1.tgz 0ms 
+(cache hit)
+npm http cache 
+commander@https://registry.npmjs.org/commander/-/commander-2.20.3.tgz 1ms 
+(cache hit)
+npm http cache 
+emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-7.0.3.tgz 0ms 
+(cache hit)
+npm http cache 
+minimist@https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz 0ms (cache 
+hit)
+npm http cache uri-js@https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz 0ms 
+(cache hit)
+npm http cache enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/e
+nhanced-resolve-4.5.0.tgz 0ms (cache hit)
+npm http cache 
+neo-async@https://registry.npmjs.org/neo-async/-/neo-async-2.6.2.tgz 0ms 
+(cache hit)
+npm http cache 
+memory-fs@https://registry.npmjs.org/memory-fs/-/memory-fs-0.5.0.tgz 0ms 
+(cache hit)
+npm http cache ajv@https://registry.npmjs.org/ajv/-/ajv-6.14.0.tgz 0ms (cache 
+hit)
+npm http cache to-regex-range@https://registry.npmjs.org/to-regex-range/-/to-re
+gex-range-2.1.1.tgz 0ms (cache hit)
+npm http cache terser-webpack-plugin@https://registry.npmjs.org/terser-webpack-
+plugin/-/terser-webpack-plugin-1.4.6.tgz 0ms (cache hit)
+npm http cache ssri@https://registry.npmjs.org/ssri/-/ssri-6.0.2.tgz 0ms 
+(cache hit)
+npm http cache serialize-javascript@https://registry.npmjs.org/serialize-javasc
+ript/-/serialize-javascript-4.0.0.tgz 0ms (cache hit)
+npm http cache rimraf@https://registry.npmjs.org/rimraf/-/rimraf-2.7.1.tgz 0ms 
+(cache hit)
+npm http cache 
+schema-utils@https://registry.npmjs.org/schema-utils/-/schema-utils-1.0.0.tgz 
+0ms (cache hit)
+npm http cache json5@https://registry.npmjs.org/json5/-/json5-1.0.2.tgz 0ms 
+(cache hit)
+npm http cache is-wsl@https://registry.npmjs.org/is-wsl/-/is-wsl-1.1.0.tgz 0ms 
+(cache hit)
+npm http cache 
+micromatch@https://registry.npmjs.org/micromatch/-/micromatch-3.1.10.tgz 0ms 
+(cache hit)
+npm http cache 
+is-number@https://registry.npmjs.org/is-number/-/is-number-3.0.0.tgz 0ms 
+(cache hit)
+npm http cache is-extendable@https://registry.npmjs.org/is-extendable/-/is-exte
+ndable-0.1.1.tgz 0ms (cache hit)
+npm http cache kind-of@https://registry.npmjs.org/kind-of/-/kind-of-3.2.2.tgz 
+0ms (cache hit)
+npm http cache 
+fill-range@https://registry.npmjs.org/fill-range/-/fill-range-4.0.0.tgz 0ms 
+(cache hit)
+npm http cache extend-shallow@https://registry.npmjs.org/extend-shallow/-/exten
+d-shallow-2.0.1.tgz 0ms (cache hit)
+npm http cache 
+estraverse@https://registry.npmjs.org/estraverse/-/estraverse-4.3.0.tgz 0ms 
+(cache hit)
+npm http cache chownr@https://registry.npmjs.org/chownr/-/chownr-1.1.4.tgz 0ms 
+(cache hit)
+npm http cache 
+eslint-scope@https://registry.npmjs.org/eslint-scope/-/eslint-scope-4.0.3.tgz 
+0ms (cache hit)
+npm http cache braces@https://registry.npmjs.org/braces/-/braces-2.3.2.tgz 0ms 
+(cache hit)
+npm http cache acorn@https://registry.npmjs.org/acorn/-/acorn-6.4.2.tgz 0ms 
+(cache hit)
+npm http cache 
+loader-utils@https://registry.npmjs.org/loader-utils/-/loader-utils-1.4.2.tgz 
+0ms (cache hit)
+npm http cache cacache@https://registry.npmjs.org/cacache/-/cacache-12.0.4.tgz 
+0ms (cache hit)
+npm http cache is-extendable@https://registry.npmjs.org/is-extendable/-/is-exte
+ndable-0.1.1.tgz 0ms (cache hit)
+npm http cache to-regex-range@https://registry.npmjs.org/to-regex-range/-/to-re
+gex-range-2.1.1.tgz 0ms (cache hit)
+npm http cache 
+is-number@https://registry.npmjs.org/is-number/-/is-number-3.0.0.tgz 0ms 
+(cache hit)
+npm http cache 
+fill-range@https://registry.npmjs.org/fill-range/-/fill-range-4.0.0.tgz 0ms 
+(cache hit)
+npm http cache kind-of@https://registry.npmjs.org/kind-of/-/kind-of-3.2.2.tgz 
+0ms (cache hit)
+npm http cache @nodelib/fs.walk@https://registry.npmjs.org/@nodelib/fs.walk/-/f
+s.walk-1.2.8.tgz 0ms (cache hit)
+npm http cache extend-shallow@https://registry.npmjs.org/extend-shallow/-/exten
+d-shallow-2.0.1.tgz 1ms (cache hit)
+npm http cache 
+fast-glob@https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.3.tgz 0ms 
+(cache hit)
+npm http cache 
+micromatch@https://registry.npmjs.org/micromatch/-/micromatch-4.0.8.tgz 0ms 
+(cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-5.7.2.tgz 0ms 
+(cache hit)
+npm http cache 
+micromatch@https://registry.npmjs.org/micromatch/-/micromatch-3.1.10.tgz 0ms 
+(cache hit)
+npm http cache braces@https://registry.npmjs.org/braces/-/braces-2.3.2.tgz 0ms 
+(cache hit)
+npm http cache caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-l
+ite-1.0.30001784.tgz 0ms (cache hit)
+npm http cache extend-shallow@https://registry.npmjs.org/extend-shallow/-/exten
+d-shallow-2.0.1.tgz 0ms (cache hit)
+npm http cache extend-shallow@https://registry.npmjs.org/extend-shallow/-/exten
+d-shallow-2.0.1.tgz 0ms (cache hit)
+npm http cache 
+shell-quote@https://registry.npmjs.org/shell-quote/-/shell-quote-1.7.2.tgz 0ms 
+(cache hit)
+npm http cache @babel/code-frame@https://registry.npmjs.org/@babel/code-frame/-
+/code-frame-7.10.4.tgz 0ms (cache hit)
+npm http cache fork-ts-checker-webpack-plugin@https://registry.npmjs.org/fork-t
+s-checker-webpack-plugin/-/fork-ts-checker-webpack-plugin-4.1.6.tgz 0ms (cache 
+hit)
+npm http cache 
+strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.0.tgz 0ms 
+(cache hit)
+npm http cache supports-color@https://registry.npmjs.org/supports-color/-/suppo
+rts-color-5.5.0.tgz 0ms (cache hit)
+npm http cache node-releases@https://registry.npmjs.org/node-releases/-/node-re
+leases-1.1.77.tgz 0ms (cache hit)
+npm http cache 
+has-flag@https://registry.npmjs.org/has-flag/-/has-flag-3.0.0.tgz 0ms (cache 
+hit)
+npm http cache globby@https://registry.npmjs.org/globby/-/globby-11.0.1.tgz 
+0ms (cache hit)
+npm http cache escape-string-regexp@https://registry.npmjs.org/escape-string-re
+gexp/-/escape-string-regexp-2.0.0.tgz 0ms (cache hit)
+npm http cache 
+cross-spawn@https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.3.tgz 0ms 
+(cache hit)
+npm http cache 
+color-name@https://registry.npmjs.org/color-name/-/color-name-1.1.3.tgz 0ms 
+(cache hit)
+npm http cache chalk@https://registry.npmjs.org/chalk/-/chalk-2.4.2.tgz 0ms 
+(cache hit)
+npm http cache color-convert@https://registry.npmjs.org/color-convert/-/color-c
+onvert-1.9.3.tgz 0ms (cache hit)
+npm http cache 
+browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.14.2.tgz 
+0ms (cache hit)
+npm http cache escape-string-regexp@https://registry.npmjs.org/escape-string-re
+gexp/-/escape-string-regexp-1.0.5.tgz 0ms (cache hit)
+npm http cache 
+loader-utils@https://registry.npmjs.org/loader-utils/-/loader-utils-2.0.0.tgz 
+0ms (cache hit)
+npm http cache 
+ansi-styles@https://registry.npmjs.org/ansi-styles/-/ansi-styles-3.2.1.tgz 0ms 
+(cache hit)
+npm http cache lodash@https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 
+0ms (cache hit)
+npm http cache 
+@babel/types@https://registry.npmjs.org/@babel/types/-/types-7.29.0.tgz 0ms 
+(cache hit)
+npm http cache @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/tra
+verse-7.29.0.tgz 0ms (cache hit)
+npm http cache @babel/template@https://registry.npmjs.org/@babel/template/-/tem
+plate-7.28.6.tgz 0ms (cache hit)
+npm http cache 
+@babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.29.2.tgz 0ms 
+(cache hit)
+npm http cache 
+@babel/helpers@https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.2.tgz 
+0ms (cache hit)
+npm http cache sockjs-client@https://registry.npmjs.org/sockjs-client/-/sockjs-
+client-1.6.1.tgz 0ms (cache hit)
+npm http cache @babel/helper-module-transforms@https://registry.npmjs.org/@babe
+l/helper-module-transforms/-/helper-module-transforms-7.28.6.tgz 0ms (cache 
+hit)
+npm http cache @babel/generator@https://registry.npmjs.org/@babel/generator/-/g
+enerator-7.29.1.tgz 0ms (cache hit)
+npm http cache debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz 0ms 
+(cache hit)
+npm http cache @pmmmwh/react-refresh-webpack-plugin@https://registry.npmjs.org/
+@pmmmwh/react-refresh-webpack-plugin/-/react-refresh-webpack-plugin-0.4.3.tgz 
+0ms (cache hit)
+npm http cache 
+source-map@https://registry.npmjs.org/source-map/-/source-map-0.7.6.tgz 0ms 
+(cache hit)
+npm http cache 
+source-map@https://registry.npmjs.org/source-map/-/source-map-0.5.7.tgz 0ms 
+(cache hit)
+npm http cache convert-source-map@https://registry.npmjs.org/convert-source-map
+/-/convert-source-map-1.9.0.tgz 0ms (cache hit)
+npm http cache 
+@babel/core@https://registry.npmjs.org/@babel/core/-/core-7.12.3.tgz 0ms 
+(cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-5.7.2.tgz 0ms 
+(cache hit)
+npm http cache 
+minimist@https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz 0ms (cache 
+hit)
+npm http cache uri-js@https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz 0ms 
+(cache hit)
+npm http cache ajv@https://registry.npmjs.org/ajv/-/ajv-6.14.0.tgz 0ms (cache 
+hit)
+npm http cache 
+schema-utils@https://registry.npmjs.org/schema-utils/-/schema-utils-1.0.0.tgz 
+0ms (cache hit)
+npm http cache json5@https://registry.npmjs.org/json5/-/json5-1.0.2.tgz 0ms 
+(cache hit)
+npm http cache 
+loader-utils@https://registry.npmjs.org/loader-utils/-/loader-utils-1.4.2.tgz 
+0ms (cache hit)
+npm http cache 
+jest-util@https://registry.npmjs.org/jest-util/-/jest-util-26.6.2.tgz 0ms 
+(cache hit)
+npm http cache 
+jest-worker@https://registry.npmjs.org/jest-worker/-/jest-worker-26.6.2.tgz 
+0ms (cache hit)
+npm http cache 
+jest-resolve@https://registry.npmjs.org/jest-resolve/-/jest-resolve-26.6.2.tgz 
+1ms (cache hit)
+npm http cache jest-haste-map@https://registry.npmjs.org/jest-haste-map/-/jest-
+haste-map-26.6.2.tgz 0ms (cache hit)
+npm http cache @babel/template@https://registry.npmjs.org/@babel/template/-/tem
+plate-7.28.6.tgz 0ms (cache hit)
+npm http cache 
+@babel/types@https://registry.npmjs.org/@babel/types/-/types-7.29.0.tgz 0ms 
+(cache hit)
+npm http cache 
+@babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.29.2.tgz 0ms 
+(cache hit)
+npm http cache @babel/generator@https://registry.npmjs.org/@babel/generator/-/g
+enerator-7.29.1.tgz 0ms (cache hit)
+npm http cache 
+jest-util@https://registry.npmjs.org/jest-util/-/jest-util-26.6.2.tgz 0ms 
+(cache hit)
+npm http cache pretty-format@https://registry.npmjs.org/pretty-format/-/pretty-
+format-26.6.2.tgz 0ms (cache hit)
+npm http cache expect@https://registry.npmjs.org/expect/-/expect-26.6.2.tgz 
+0ms (cache hit)
+npm http cache jest-snapshot@https://registry.npmjs.org/jest-snapshot/-/jest-sn
+apshot-26.6.2.tgz 0ms (cache hit)
+npm http cache @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/tra
+verse-7.29.0.tgz 0ms (cache hit)
+npm http cache tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 0ms 
+(cache hit)
+npm http cache 
+jest-watcher@https://registry.npmjs.org/jest-watcher/-/jest-watcher-26.6.2.tgz 
+0ms (cache hit)
+npm http cache tsutils@https://registry.npmjs.org/tsutils/-/tsutils-3.21.0.tgz 
+0ms (cache hit)
+npm http cache lodash@https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 
+0ms (cache hit)
+npm http cache @typescript-eslint/types@https://registry.npmjs.org/@typescript-
+eslint/types/-/types-3.10.1.tgz 0ms (cache hit)
+npm http cache @typescript-eslint/visitor-keys@https://registry.npmjs.org/@type
+script-eslint/visitor-keys/-/visitor-keys-3.10.1.tgz 0ms (cache hit)
+npm http cache eslint-visitor-keys@https://registry.npmjs.org/eslint-visitor-ke
+ys/-/eslint-visitor-keys-1.3.0.tgz 0ms (cache hit)
+npm http cache 
+eslint-utils@https://registry.npmjs.org/eslint-utils/-/eslint-utils-2.1.0.tgz 
+0ms (cache hit)
+npm http cache node-exports-info@https://registry.npmjs.org/node-exports-info/-
+/node-exports-info-1.6.0.tgz 0ms (cache hit)
+npm http cache object.assign@https://registry.npmjs.org/object.assign/-/object.
+assign-4.1.7.tgz 0ms (cache hit)
+npm http cache object-inspect@https://registry.npmjs.org/object-inspect/-/objec
+t-inspect-1.13.4.tgz 0ms (cache hit)
+npm http cache function.prototype.name@https://registry.npmjs.org/function.prot
+otype.name/-/function.prototype.name-1.1.8.tgz 0ms (cache hit)
+npm http cache math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/mat
+h-intrinsics-1.1.0.tgz 0ms (cache hit)
+npm http cache 
+es-abstract@https://registry.npmjs.org/es-abstract/-/es-abstract-1.24.1.tgz 
+0ms (cache hit)
+npm http cache object.entries@https://registry.npmjs.org/object.entries/-/objec
+t.entries-1.1.9.tgz 0ms (cache hit)
+npm http cache jsx-ast-utils@https://registry.npmjs.org/jsx-ast-utils/-/jsx-ast
+-utils-3.3.5.tgz 0ms (cache hit)
+npm http cache es-iterator-helpers@https://registry.npmjs.org/es-iterator-helpe
+rs/-/es-iterator-helpers-1.3.1.tgz 0ms (cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 0ms 
+(cache hit)
+npm http cache 
+doctrine@https://registry.npmjs.org/doctrine/-/doctrine-2.1.0.tgz 0ms (cache 
+hit)
+npm http cache 
+resolve@https://registry.npmjs.org/resolve/-/resolve-2.0.0-next.6.tgz 0ms 
+(cache hit)
+npm http cache object.assign@https://registry.npmjs.org/object.assign/-/object.
+assign-4.1.7.tgz 0ms (cache hit)
+npm http cache axobject-query@https://registry.npmjs.org/axobject-query/-/axobj
+ect-query-4.1.0.tgz 0ms (cache hit)
+npm http cache 
+aria-query@https://registry.npmjs.org/aria-query/-/aria-query-5.3.2.tgz 0ms 
+(cache hit)
+npm http cache 
+axe-core@https://registry.npmjs.org/axe-core/-/axe-core-4.11.2.tgz 0ms (cache 
+hit)
+npm http cache tslib@https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz 0ms 
+(cache hit)
+npm http cache tsutils@https://registry.npmjs.org/tsutils/-/tsutils-3.21.0.tgz 
+0ms (cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 0ms 
+(cache hit)
+npm http cache @typescript-eslint/typescript-estree@https://registry.npmjs.org/
+@typescript-eslint/typescript-estree/-/typescript-estree-4.33.0.tgz 0ms (cache 
+hit)
+npm http cache @typescript-eslint/scope-manager@https://registry.npmjs.org/@typ
+escript-eslint/scope-manager/-/scope-manager-4.33.0.tgz 0ms (cache hit)
+npm http cache @typescript-eslint/experimental-utils@https://registry.npmjs.org
+/@typescript-eslint/experimental-utils/-/experimental-utils-4.33.0.tgz 0ms 
+(cache hit)
+npm http cache jsx-ast-utils@https://registry.npmjs.org/jsx-ast-utils/-/jsx-ast
+-utils-3.3.5.tgz 0ms (cache hit)
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 0ms 
+(cache hit)
+npm http cache 
+doctrine@https://registry.npmjs.org/doctrine/-/doctrine-2.1.0.tgz 0ms (cache 
+hit)
+npm http cache debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz 0ms 
+(cache hit)
+npm http cache 
+fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.0.tgz 0ms (cache 
+hit)
+npm http cache lodash@https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 
+0ms (cache hit)
+npm http cache uri-js@https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz 0ms 
+(cache hit)
+npm http cache table@https://registry.npmjs.org/table/-/table-6.9.0.tgz 0ms 
+(cache hit)
+npm http cache json-schema-traverse@https://registry.npmjs.org/json-schema-trav
+erse/-/json-schema-traverse-1.0.0.tgz 0ms (cache hit)
+npm http cache js-yaml@https://registry.npmjs.org/js-yaml/-/js-yaml-3.14.2.tgz 
+0ms (cache hit)
+npm http cache 
+enquirer@https://registry.npmjs.org/enquirer/-/enquirer-2.4.1.tgz 0ms (cache 
+hit)
+npm http cache ajv@https://registry.npmjs.org/ajv/-/ajv-6.14.0.tgz 0ms (cache 
+hit)
+npm http cache @eslint/eslintrc@https://registry.npmjs.org/@eslint/eslintrc/-/e
+slintrc-0.4.3.tgz 0ms (cache hit)
+npm http cache @babel/code-frame@https://registry.npmjs.org/@babel/code-frame/-
+/code-frame-7.12.11.tgz 0ms (cache hit)
+npm http cache ignore@https://registry.npmjs.org/ignore/-/ignore-4.0.6.tgz 0ms 
+(cache hit)
+npm http cache eslint-visitor-keys@https://registry.npmjs.org/eslint-visitor-ke
+ys/-/eslint-visitor-keys-1.3.0.tgz 0ms (cache hit)
+npm http cache 
+eslint-utils@https://registry.npmjs.org/eslint-utils/-/eslint-utils-2.1.0.tgz 
+0ms (cache hit)
+npm http cache 
+picocolors@https://registry.npmjs.org/picocolors/-/picocolors-0.2.1.tgz 0ms 
+(cache hit)
+npm http cache postcss@https://registry.npmjs.org/postcss/-/postcss-7.0.39.tgz 
+0ms (cache hit)
+npm http cache 
+loader-utils@https://registry.npmjs.org/loader-utils/-/loader-utils-2.0.4.tgz 
+0ms (cache hit)
+npm http cache 
+underscore@https://registry.npmjs.org/underscore/-/underscore-1.13.6.tgz 0ms 
+(cache hit)
+npm http cache esprima@https://registry.npmjs.org/esprima/-/esprima-1.2.5.tgz 
+0ms (cache hit)
+npm http cache 
+jsonpath@https://registry.npmjs.org/jsonpath/-/jsonpath-1.3.0.tgz 0ms (cache 
+hit)
+npm http cache @babel/template@https://registry.npmjs.org/@babel/template/-/tem
+plate-7.28.6.tgz 0ms (cache hit)
+npm http cache @babel/generator@https://registry.npmjs.org/@babel/generator/-/g
+enerator-7.29.1.tgz 0ms (cache hit)
+npm http cache 
+@babel/types@https://registry.npmjs.org/@babel/types/-/types-7.29.0.tgz 0ms 
+(cache hit)
+npm http cache @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/tra
+verse-7.29.0.tgz 0ms (cache hit)
+npm http cache 
+@babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.29.2.tgz 0ms 
+(cache hit)
+npm http cache ajv@https://registry.npmjs.org/ajv/-/ajv-8.18.0.tgz 0ms (cache 
+hit)
+npm http cache eslint-visitor-keys@https://registry.npmjs.org/eslint-visitor-ke
+ys/-/eslint-visitor-keys-1.3.0.tgz 0ms (cache hit)
+npm http cache @typescript-eslint/eslint-plugin@https://registry.npmjs.org/@typ
+escript-eslint/eslint-plugin/-/eslint-plugin-4.33.0.tgz 0ms (cache hit)
+npm http cache eslint-plugin-react@https://registry.npmjs.org/eslint-plugin-rea
+ct/-/eslint-plugin-react-7.37.5.tgz 1ms (cache hit)
+npm http cache 
+fs-extra@https://registry.npmjs.org/fs-extra/-/fs-extra-9.1.0.tgz 0ms (cache 
+hit)
+npm http cache eslint-plugin-jsx-a11y@https://registry.npmjs.org/eslint-plugin-
+jsx-a11y/-/eslint-plugin-jsx-a11y-6.10.2.tgz 0ms (cache hit)
+npm http fetch POST 200 
+https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1897ms
+npm http cache semver@https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 0ms 
+(cache hit)
+npm http cache yargs@https://registry.npmjs.org/yargs/-/yargs-13.3.2.tgz 0ms 
+(cache hit)
+npm http cache @typescript-eslint/typescript-estree@https://registry.npmjs.org/
+@typescript-eslint/typescript-estree/-/typescript-estree-3.10.1.tgz 0ms (cache 
+hit)
+npm http cache @typescript-eslint/experimental-utils@https://registry.npmjs.org
+/@typescript-eslint/experimental-utils/-/experimental-utils-3.10.1.tgz 0ms 
+(cache hit)
+npm http cache prompts@https://registry.npmjs.org/prompts/-/prompts-2.4.0.tgz 
+0ms (cache hit)
+npm http cache https://registry.npmjs.org/ansi-html 7674ms (cache hit)
+npm http cache https://registry.npmjs.org/browserslist 7699ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7661ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7665ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7668ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7685ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7699ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7808ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7865ms (cache hit)
+npm http cache https://registry.npmjs.org/browserslist 7143ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 7150ms (cache hit)
+npm http cache https://registry.npmjs.org/ansi-html 7149ms (cache hit)
+npm http cache https://registry.npmjs.org/braces 7153ms (cache hit)
+npm http cache https://registry.npmjs.org/cross-spawn 7153ms (cache hit)
+npm http cache https://registry.npmjs.org/serialize-javascript 7154ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/micromatch 7157ms (cache hit)
+npm http cache https://registry.npmjs.org/ip 7159ms (cache hit)
+npm http cache https://registry.npmjs.org/ejs 7162ms (cache hit)
+npm http cache https://registry.npmjs.org/loader-utils 7162ms (cache hit)
+npm http cache https://registry.npmjs.org/http-proxy-middleware 7168ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/shell-quote 7179ms (cache hit)
+npm http cache https://registry.npmjs.org/immer 7184ms (cache hit)
+npm http cache https://registry.npmjs.org/postcss 7199ms (cache hit)
+npm http cache https://registry.npmjs.org/webpack-dev-server 7208ms (cache hit)
+npm http cache https://registry.npmjs.org/semver 8362ms (cache hit)
+npm http cache https://registry.npmjs.org/underscore 7229ms (cache hit)
+npm http cache https://registry.npmjs.org/minimatch 7244ms (cache hit)
+npm http cache https://registry.npmjs.org/webpack-dev-middleware 7255ms (cache 
+hit)
+npm http fetch GET 200 https://registry.npmjs.org/jest 9564ms (cache 
+revalidated)
+npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer 
+supported
+npm http fetch GET 200 https://registry.npmjs.org/import-local 11388ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/jsesc 11391ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/loose-envify 11400ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/which 11582ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/multicast-dns 11581ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/update-browserslist-db 
+11596ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/he 11608ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/detect-port-alt 11610ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/cssesc 11621ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/mkdirp 12042ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/is-docker 12063ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/json5 12078ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/atob 12071ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/css-prefers-color-scheme 
+12081ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/mime 12281ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/regjsparser 12291ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/html-minifier-terser 12310ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@nodelib%2ffs.scandir 
+12303ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/regexp.prototype.flags 
+12304ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/string.prototype.matchall 
+12311ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/is-ci 12337ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/errno 12338ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/css-blank-pseudo 12345ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/esprima 12354ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/which 12358ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/which 12357ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/which 12361ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/cssesc 12386ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/cssesc 12402ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/cssesc 12407ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/cssesc 12408ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/globalthis 12442ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/escodegen 12484ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/json5 12590ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-module-utils 12604ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/pretty-error 12620ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/es-to-primitive 12611ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@cnakazawa%2fwatch 12665ms 
+(cache miss)
+npm http cache https://registry.npmjs.org/ansi-html/-/ansi-html-0.0.7.tgz 
+5092ms (cache hit)
+npm http cache https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 5054ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 5081ms 
+(cache hit)
+npm http cache 
+https://registry.npmjs.org/browserslist/-/browserslist-4.28.2.tgz 5092ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/semver/-/semver-5.7.2.tgz 5086ms 
+(cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/mime 12762ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/rimraf 12823ms (cache miss)
+npm http cache https://registry.npmjs.org/semver/-/semver-5.7.2.tgz 4989ms 
+(cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/sane 12949ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/css-has-pseudo 12942ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/object.values 12926ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/language-subtag-registry 
+12057ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/es6-symbol 12923ms (cache 
+miss)
+npm http cache https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 5081ms 
+(cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/babylon 13014ms (cache miss)
+npm http cache https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 4812ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/semver/-/semver-5.7.2.tgz 5488ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/semver/-/semver-5.7.2.tgz 5491ms 
+(cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/rimraf 13195ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/rimraf 13199ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/rimraf 13200ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/baseline-browser-mapping 
+13276ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/spdy 13369ms (cache miss)
+npm http cache https://registry.npmjs.org/jest/-/jest-26.6.0.tgz 4172ms (cache 
+hit)
+npm http fetch GET 200 https://registry.npmjs.org/acorn 14029ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/@babel%2fplugin-transform-typescript 14865ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/qs 14834ms (cache miss)
+npm http cache 
+https://registry.npmjs.org/import-local/-/import-local-3.2.0.tgz 4201ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz 4215ms 
+(cache hit)
+npm http cache 
+https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 4210ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/which/-/which-2.0.2.tgz 4046ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/update-browserslist-db/-/update-brows
+erslist-db-1.2.3.tgz 4048ms (cache hit)
+npm http cache https://registry.npmjs.org/he/-/he-1.2.0.tgz 4034ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/multicast-dns/-/multicast-dns-7.2.5.tgz 4072ms 
+(cache hit)
+npm http cache 
+https://registry.npmjs.org/detect-port-alt/-/detect-port-alt-1.1.6.tgz 4043ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 4091ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/mkdirp/-/mkdirp-0.5.6.tgz 3830ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/is-docker/-/is-docker-2.2.1.tgz 
+3826ms (cache hit)
+npm http cache https://registry.npmjs.org/json5/-/json5-2.2.3.tgz 3814ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/css-prefers-color-scheme/-/css-prefer
+s-color-scheme-3.1.1.tgz 3811ms (cache hit)
+npm http cache https://registry.npmjs.org/atob/-/atob-2.1.2.tgz 3824ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/mime/-/mime-1.6.0.tgz 3804ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/regjsparser/-/regjsparser-0.13.0.tgz 
+3811ms (cache hit)
+npm http cache https://registry.npmjs.org/regexp.prototype.flags/-/regexp.proto
+type.flags-1.5.4.tgz 3792ms (cache hit)
+npm http cache https://registry.npmjs.org/html-minifier-terser/-/html-minifier-
+terser-5.1.1.tgz 3814ms (cache hit)
+npm http cache https://registry.npmjs.org/string.prototype.matchall/-/string.pr
+ototype.matchall-4.0.12.tgz 3812ms (cache hit)
+npm http cache https://registry.npmjs.org/errno/-/errno-0.1.8.tgz 3808ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/is-ci/-/is-ci-2.0.0.tgz 3820ms 
+(cache hit)
+npm http cache 
+https://registry.npmjs.org/css-blank-pseudo/-/css-blank-pseudo-0.1.4.tgz 
+3811ms (cache hit)
+npm http cache https://registry.npmjs.org/esprima/-/esprima-4.0.1.tgz 3807ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/which/-/which-1.3.1.tgz 3874ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/which/-/which-1.3.1.tgz 3880ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/which/-/which-1.3.1.tgz 3876ms 
+(cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/jest-validate 16295ms (cache 
+miss)
+npm http cache https://registry.npmjs.org/cssesc/-/cssesc-2.0.0.tgz 3871ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/cssesc/-/cssesc-2.0.0.tgz 3866ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/cssesc/-/cssesc-2.0.0.tgz 3896ms 
+(cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/jest-diff 16320ms (cache 
+miss)
+npm http cache https://registry.npmjs.org/globalthis/-/globalthis-1.0.4.tgz 
+3894ms (cache hit)
+npm http cache https://registry.npmjs.org/escodegen/-/escodegen-2.1.0.tgz 
+3904ms (cache hit)
+npm http cache https://registry.npmjs.org/json5/-/json5-1.0.2.tgz 3949ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/eslint-module-utils/-/eslint-module-u
+tils-2.12.1.tgz 3961ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/pretty-error/-/pretty-error-2.1.2.tgz 3968ms (cache 
+hit)
+npm http cache 
+https://registry.npmjs.org/es-to-primitive/-/es-to-primitive-1.3.0.tgz 3975ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/mime/-/mime-2.6.0.tgz 4280ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz 4295ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/cssesc/-/cssesc-2.0.0.tgz 4954ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/sane/-/sane-4.1.0.tgz 4450ms (cache 
+hit)
+npm http cache 
+https://registry.npmjs.org/css-has-pseudo/-/css-has-pseudo-0.10.0.tgz 4449ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/es6-symbol/-/es6-symbol-3.1.4.tgz 
+4444ms (cache hit)
+npm http cache 
+https://registry.npmjs.org/object.values/-/object.values-1.2.1.tgz 4459ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/language-subtag-registry/-/language-s
+ubtag-registry-0.3.23.tgz 4455ms (cache hit)
+npm http cache https://registry.npmjs.org/babylon/-/babylon-6.18.0.tgz 4574ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/rimraf/-/rimraf-2.7.1.tgz 4377ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/rimraf/-/rimraf-2.7.1.tgz 4381ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/baseline-browser-mapping/-/baseline-b
+rowser-mapping-2.10.13.tgz 4352ms (cache hit)
+npm http fetch GET 200 
+https://registry.npmjs.org/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz 5331ms 
+(cache revalidated)
+npm http cache https://registry.npmjs.org/spdy/-/spdy-4.0.2.tgz 4259ms (cache 
+hit)
+npm http cache https://registry.npmjs.org/rimraf/-/rimraf-2.7.1.tgz 4706ms 
+(cache hit)
+npm http fetch GET 200 
+https://registry.npmjs.org/@cnakazawa/watch/-/watch-1.0.4.tgz 5324ms (cache 
+revalidated)
+npm http cache https://registry.npmjs.org/acorn/-/acorn-7.4.1.tgz 4481ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/qs/-/qs-6.14.2.tgz 4198ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/@babel/plugin-transform-types
+cript/-/plugin-transform-typescript-7.28.6.tgz 5499ms (cache revalidated)
+npm http cache 
+https://registry.npmjs.org/jest-validate/-/jest-validate-26.6.2.tgz 4441ms 
+(cache hit)
+npm http cache https://registry.npmjs.org/jest-diff/-/jest-diff-26.6.2.tgz 
+4442ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/jest-runtime 23284ms (cache 
+miss)
+npm warn deprecated babel-eslint@10.1.0: babel-eslint is now 
+@babel/eslint-parser. This package will no longer receive updates.
+npm http cache 
+https://registry.npmjs.org/jest-runtime/-/jest-runtime-26.6.3.tgz 2695ms 
+(cache hit)
+npm warn deprecated @hapi/hoek@8.5.1: This version has been deprecated and is 
+no longer supported or maintained
+npm http fetch GET 200 https://registry.npmjs.org/rollup 34486ms (cache miss)
+npm warn deprecated @hapi/joi@15.1.1: Switch to 'npm install joi'
+npm http fetch GET 200 https://registry.npmjs.org/terser/-/terser-4.8.1.tgz 
+38952ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/react-scripts 2250ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/rollup/-/rollup-1.32.1.tgz 
+39355ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/yargs/-/yargs-13.3.2.tgz 
+38366ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/sass-loader 3796ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/css-loader 4050ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/jest-snapshot 5086ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/eslint 7665ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/react-dom/-/react-dom-17.0.2.tgz 44790ms (cache 
+miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/axe-core/-/axe-core-4.11.2.tgz 45452ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/workbox-routing/-/workbox-routing-5.1.4.tgz 45565ms 
+(cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/webpack-dev-server/-/webpack-dev-server-3.11.1.tgz 
+48587ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/sockjs-client/-/sockjs-client-1.6.1.tgz 54865ms 
+(cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/workbox-precaching/-/workbox-precaching-5.1.4.tgz 
+56148ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/sockjs-client/-/sockjs-client-1.6.1.tgz 56157ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/typescript
+-estree/-/typescript-estree-3.10.1.tgz 55294ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/typescript
+-estree/-/typescript-estree-4.33.0.tgz 58285ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@surma/rollup-plugin-off-main
+-thread/-/rollup-plugin-off-main-thread-1.4.2.tgz 58640ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/typescript
+-estree/-/typescript-estree-4.33.0.tgz 59897ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/@typescript-eslint%2ftypescript-estree 26740ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/fork-ts-checker-webpack-plugi
+n/-/fork-ts-checker-webpack-plugin-4.1.6.tgz 64110ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/workbox-core/-/workbox-core-5.1.4.tgz 64529ms 
+(cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/eslint-plugin-jest/-/eslint-plugin-jest-24.7.0.tgz 
+65178ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/chokidar 1239ms (cache miss)
+npm http cache https://registry.npmjs.org/sane 908ms (cache hit)
+npm http fetch GET 200 https://registry.npmjs.org/anymatch 1168ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/readdirp 1263ms (cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/fork-ts-checker-webpack-plugin 2029ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/webpack 4160ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/react-dev-utils 798ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/rollup-plugin-terser 552ms 
+(cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/terser-webpack-plugin 1190ms 
+(cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/@pmmmwh%2freact-refresh-webpack-plugin 522ms (cache 
+revalidated)
+npm http fetch GET 200 
+https://registry.npmjs.org/@surma%2frollup-plugin-off-main-thread 534ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/recursive-readdir 1232ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/jsonpath 399ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/workbox-build 789ms (cache 
+revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/experiment
+al-utils/-/experimental-utils-4.33.0.tgz 82842ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/watchpack-chokidar2 906ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/experiment
+al-utils/-/experimental-utils-3.10.1.tgz 81170ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/experiment
+al-utils/-/experimental-utils-4.33.0.tgz 83235ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/jest-haste-map 822ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/url-loader 656ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/file-loader 707ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/eslint-webpack-plugin 749ms 
+(cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/style-loader 754ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/mini-css-extract-plugin 
+924ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/workbox-webpack-plugin 
+1171ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/webpack-manifest-plugin 
+1336ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/babel-loader 1426ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/html-webpack-plugin 1705ms 
+(cache miss)
+npm http fetch GET 200 
+https://registry.npmjs.org/optimize-css-assets-webpack-plugin 1871ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/bfj 369ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/watchpack 555ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/jest-circus 1464ms (cache 
+miss)
+npm http fetch GET 200 https://registry.npmjs.org/webpack/-/webpack-4.44.2.tgz 
+94309ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/eslint/-/eslint-7.32.0.tgz 
+100487ms (cache miss)
+npm warn deprecated eslint@7.32.0: This version is no longer supported. Please 
+see https://eslint.org/version-support for other options.
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/eslint-plu
+gin/-/eslint-plugin-4.33.0.tgz 100207ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/scope-mana
+ger/-/scope-manager-4.33.0.tgz 103137ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/@typescript-eslint/scope-mana
+ger/-/scope-manager-4.33.0.tgz 103328ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 
+108221ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 
+108274ms (cache miss)
+npm http fetch GET 200 https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz 
+108231ms (cache miss)
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     'C:\\Users\\harendra\\OneDrive\\Desktop\\to 
+do\\node_modules\\.css-select-base-adapter-70kEZH3e',
+npm warn cleanup     [Error: EBUSY: resource busy or locked, rmdir 
+'C:\Users\harendra\OneDrive\Desktop\to 
+do\node_modules\.css-select-base-adapter-70kEZH3e'] {
+npm warn cleanup       errno: -4082,
+npm warn cleanup       code: 'EBUSY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: 'C:\\Users\\harendra\\OneDrive\\Desktop\\to 
+do\\node_modules\\.css-select-base-adapter-70kEZH3e'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+
+added 154 packages, removed 309 packages, changed 206 packages, and audited 1659 packages in 3m
+
+188 packages are looking for funding
+  run `npm fund` for details
+
+43 vulnerabilities (11 moderate, 25 high, 7 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+npm info ok
